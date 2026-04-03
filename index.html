@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infografía - Liderazgo Transformacional e Innovación Organizacional</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: #0B0F1A;
+    color: #E8ECF4;
+    min-height: 100vh;
+  }
+
+  .infographic {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    position: relative;
+  }
+
+  /* ========== HEADER ========== */
+  .header {
+    text-align: center;
+    padding: 60px 20px 50px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    background: linear-gradient(160deg, #0D1B3E 0%, #1A1040 40%, #2D1548 100%);
+    margin-bottom: 48px;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(ellipse at 30% 20%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+    animation: pulseGlow 8s ease-in-out infinite alternate;
+  }
+
+  @keyframes pulseGlow {
+    0% { opacity: 0.6; transform: scale(1); }
+    100% { opacity: 1; transform: scale(1.05); }
+  }
+
+  .header-badge {
+    display: inline-block;
+    padding: 6px 20px;
+    background: rgba(99, 102, 241, 0.2);
+    border: 1px solid rgba(99, 102, 241, 0.4);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #A5B4FC;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 24px;
+  }
+
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(135deg, #FFFFFF 0%, #C7D2FE 50%, #F0ABFC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 16px;
+  }
+
+  .header p {
+    font-size: 1rem;
+    color: #94A3B8;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ========== SECTION TITLE ========== */
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .section-title .icon-box {
+    width: 48px; height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+  }
+
+  .section-title h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+  }
+
+  .section-title .line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(148,163,184,0.3) 0%, transparent 100%);
+  }
+
+  /* ========== SECTION 1: LIDERAZGO ========== */
+  .section-liderazgo { margin-bottom: 56px; }
+
+  .section-liderazgo .icon-box {
+    background: linear-gradient(135deg, #6366F1, #8B5CF6);
+    box-shadow: 0 4px 20px rgba(99,102,241,0.3);
+  }
+
+  .section-liderazgo h2 { color: #C7D2FE; }
+
+  .definition-card {
+    background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(139,92,246,0.05));
+    border: 1px solid rgba(99,102,241,0.2);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .definition-card::before {
+    content: '"';
+    position: absolute;
+    top: -10px; left: 16px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 5rem;
+    color: rgba(99,102,241,0.15);
+    line-height: 1;
+  }
+
+  .definition-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #CBD5E1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .definition-card .author {
+    margin-top: 12px;
+    font-size: 0.8rem;
+    color: #818CF8;
+    font-weight: 600;
+  }
+
+  /* 4 I's Grid */
+  .four-i-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .i-card {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(99,102,241,0.15);
+    border-radius: 16px;
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+  }
+
+  .i-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(99,102,241,0.4);
+  }
+
+  .i-card .i-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    background: linear-gradient(135deg, #6366F1, #A78BFA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .i-card h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #E2E8F0;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .i-card p {
+    font-size: 0.82rem;
+    color: #94A3B8;
+    line-height: 1.55;
+  }
+
+  .i-card .emoji-icon {
+    position: absolute;
+    top: 16px; right: 16px;
+    font-size: 1.5rem;
+    opacity: 0.5;
+  }
+
+  /* ========== SECTION 2: INNOVACIÓN ========== */
+  .section-innovacion { margin-bottom: 56px; }
+
+  .section-innovacion .icon-box {
+    background: linear-gradient(135deg, #EC4899, #F43F5E);
+    box-shadow: 0 4px 20px rgba(236,72,153,0.3);
+  }
+
+  .section-innovacion h2 { color: #FBCFE8; }
+
+  .innovation-types {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .inno-card {
+    background: rgba(15,23,42,0.6);
+    border: 1px solid rgba(236,72,153,0.15);
+    border-radius: 16px;
+    padding: 24px 20px;
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s;
+  }
+
+  .inno-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(236,72,153,0.4);
+  }
+
+  .inno-card .inno-icon {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+  }
+
+  .inno-card:nth-child(1) .inno-icon { background: linear-gradient(135deg, rgba(236,72,153,0.2), rgba(244,63,94,0.2)); }
+  .inno-card:nth-child(2) .inno-icon { background: linear-gradient(135deg, rgba(251,146,60,0.2), rgba(234,88,12,0.2)); }
+  .inno-card:nth-child(3) .inno-icon { background: linear-gradient(135deg, rgba(34,211,238,0.2), rgba(6,182,212,0.2)); }
+  .inno-card:nth-child(4) .inno-icon { background: linear-gradient(135deg, rgba(163,230,53,0.2), rgba(101,163,13,0.2)); }
+
+  .inno-card h3 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #E2E8F0;
+    margin-bottom: 6px;
+  }
+
+  .inno-card p {
+    font-size: 0.78rem;
+    color: #94A3B8;
+    line-height: 1.5;
+  }
+
+  /* ========== NEXO / CONNECTION ========== */
+  .nexo-section {
+    background: linear-gradient(135deg, rgba(99,102,241,0.06), rgba(236,72,153,0.06));
+    border: 1px solid rgba(148,163,184,0.12);
+    border-radius: 20px;
+    padding: 36px 28px;
+    margin-bottom: 56px;
+    position: relative;
+  }
+
+  .nexo-title {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .nexo-title h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    background: linear-gradient(135deg, #A5B4FC, #F9A8D4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .nexo-title p {
+    font-size: 0.85rem;
+    color: #64748B;
+    margin-top: 6px;
+  }
+
+  .nexo-points {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nexo-point {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .nexo-point .np-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin-top: 6px;
+    flex-shrink: 0;
+  }
+
+  .nexo-point:nth-child(1) .np-dot { background: #818CF8; }
+  .nexo-point:nth-child(2) .np-dot { background: #F472B6; }
+  .nexo-point:nth-child(3) .np-dot { background: #34D399; }
+  .nexo-point:nth-child(4) .np-dot { background: #FBBF24; }
+
+  .nexo-point strong {
+    color: #E2E8F0;
+    font-size: 0.88rem;
+  }
+
+  .nexo-point p {
+    font-size: 0.82rem;
+    color: #94A3B8;
+    line-height: 1.55;
+    margin-top: 2px;
+  }
+
+  /* ========== DESAFÍOS ========== */
+  .challenges-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 56px;
+  }
+
+  .challenge-card {
+    background: rgba(251,146,60,0.05);
+    border: 1px solid rgba(251,146,60,0.15);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .challenge-card .ch-icon {
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .challenge-card h4 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #FCD34D;
+    margin-bottom: 4px;
+  }
+
+  .challenge-card p {
+    font-size: 0.78rem;
+    color: #94A3B8;
+    line-height: 1.5;
+  }
+
+  /* ========== FOOTER ========== */
+  .footer {
+    text-align: center;
+    padding: 32px 20px;
+    border-top: 1px solid rgba(148,163,184,0.1);
+  }
+
+  .footer p {
+    font-size: 0.75rem;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  .footer .refs {
+    margin-top: 16px;
+    font-size: 0.68rem;
+    color: #334155;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+  }
+
+  /* ========== ANIMATIONS ========== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .header { animation: fadeUp 0.8s ease-out; }
+  .section-liderazgo { animation: fadeUp 0.8s ease-out 0.1s both; }
+  .section-innovacion { animation: fadeUp 0.8s ease-out 0.2s both; }
+  .nexo-section { animation: fadeUp 0.8s ease-out 0.3s both; }
+
+  @media (max-width: 600px) {
+    .four-i-grid, .innovation-types { grid-template-columns: 1fr; }
+    .challenges-strip { grid-template-columns: 1fr; }
+    .infographic { padding: 20px 12px; }
+    .header { padding: 40px 16px 36px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="infographic">
+
+  <!-- ===== HEADER ===== -->
+  <div class="header">
+    <div class="header-badge">Análisis Siglo XXI</div>
+    <h1>Liderazgo Transformacional<br>e Innovación Organizacional</h1>
+    <p>Cómo los líderes visionarios impulsan la capacidad innovadora de las organizaciones en un mundo volátil, incierto, complejo y ambiguo.</p>
+  </div>
+
+  <!-- ===== SECCIÓN 1: LIDERAZGO TRANSFORMACIONAL ===== -->
+  <div class="section-liderazgo">
+    <div class="section-title">
+      <div class="icon-box">🔥</div>
+      <h2>Liderazgo Transformacional</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="definition-card">
+      <p>Estilo de liderazgo en el que los líderes logran que sus seguidores trasciendan sus intereses individuales en favor de los objetivos colectivos, generando compromiso, motivación y un desempeño superior al esperado.</p>
+      <div class="author">— Bass & Riggio (2006)</div>
+    </div>
+
+    <div class="four-i-grid">
+      <div class="i-card">
+        <span class="emoji-icon">⭐</span>
+        <div class="i-number">I</div>
+        <h3>Influencia Idealizada</h3>
+        <p>El líder actúa como modelo ético, generando confianza, admiración y una identidad colectiva sólida.</p>
+      </div>
+      <div class="i-card">
+        <span class="emoji-icon">🎯</span>
+        <div class="i-number">I</div>
+        <h3>Motivación Inspiracional</h3>
+        <p>Comunica una visión atractiva que moviliza emocionalmente y proporciona sentido de propósito colectivo.</p>
+      </div>
+      <div class="i-card">
+        <span class="emoji-icon">💡</span>
+        <div class="i-number">I</div>
+        <h3>Estimulación Intelectual</h3>
+        <p>Desafía supuestos, fomenta el pensamiento crítico y protege la experimentación creativa del estigma del fracaso.</p>
+      </div>
+      <div class="i-card">
+        <span class="emoji-icon">🤝</span>
+        <div class="i-number">I</div>
+        <h3>Consideración Individualizada</h3>
+        <p>Atención personalizada al desarrollo de cada colaborador, empoderándolos para asumir riesgos creativos.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SECCIÓN 2: INNOVACIÓN ORGANIZACIONAL ===== -->
+  <div class="section-innovacion">
+    <div class="section-title">
+      <div class="icon-box">🚀</div>
+      <h2>Innovación Organizacional</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="definition-card" style="border-color: rgba(236,72,153,0.2); background: linear-gradient(135deg, rgba(236,72,153,0.08), rgba(244,63,94,0.05));">
+      <p>Capacidad de una organización para generar, adoptar e implementar nuevas ideas, procesos, productos o servicios que agreguen valor y mejoren su posición competitiva en un entorno de cambio permanente.</p>
+      <div class="author" style="color: #F472B6;">— Drucker (2014); Manual de Oslo, OCDE (2018)</div>
+    </div>
+
+    <div class="innovation-types">
+      <div class="inno-card">
+        <div class="inno-icon">📦</div>
+        <h3>De Producto</h3>
+        <p>Nuevos bienes o servicios, o mejoras significativas en los existentes.</p>
+      </div>
+      <div class="inno-card">
+        <div class="inno-icon">⚙️</div>
+        <h3>De Proceso</h3>
+        <p>Métodos de producción o distribución nuevos o mejorados.</p>
+      </div>
+      <div class="inno-card">
+        <div class="inno-icon">📣</div>
+        <h3>De Marketing</h3>
+        <p>Nuevos enfoques en diseño, posicionamiento, precio o distribución.</p>
+      </div>
+      <div class="inno-card">
+        <div class="inno-icon">🏗️</div>
+        <h3>Organizacional</h3>
+        <p>Nuevas prácticas de gestión, estructuras o relaciones externas.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NEXO ===== -->
+  <div class="nexo-section">
+    <div class="nexo-title">
+      <h2>¿Cómo se conectan?</h2>
+      <p>El vínculo entre liderazgo transformacional e innovación</p>
+    </div>
+    <div class="nexo-points">
+      <div class="nexo-point">
+        <div class="np-dot"></div>
+        <div>
+          <strong>Seguridad psicológica</strong>
+          <p>El líder crea un clima donde el fracaso es aprendizaje, reduciendo el miedo y estimulando la toma de riesgos calculados (Afsar et al., 2014).</p>
+        </div>
+      </div>
+      <div class="nexo-point">
+        <div class="np-dot"></div>
+        <div>
+          <strong>Motivación intrínseca</strong>
+          <p>La estimulación intelectual y la motivación inspiracional generan el motor interno necesario para la creatividad sostenida (Amabile, 1996).</p>
+        </div>
+      </div>
+      <div class="nexo-point">
+        <div class="np-dot"></div>
+        <div>
+          <strong>Cultura de aprendizaje</strong>
+          <p>El líder como diseñador construye sistemas que institucionalizan el aprendizaje y la mejora continua (Senge, 2006).</p>
+        </div>
+      </div>
+      <div class="nexo-point">
+        <div class="np-dot"></div>
+        <div>
+          <strong>Mediación cultural</strong>
+          <p>El liderazgo transformacional moldea normas y valores que sostienen la innovación a largo plazo (Hughes et al., 2018).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DESAFÍOS ===== -->
+  <div class="challenges-strip">
+    <div class="challenge-card">
+      <div class="ch-icon">⚠️</div>
+      <div>
+        <h4>Dependencia del líder</h4>
+        <p>Un énfasis excesivo en la figura del líder puede reducir la autonomía crítica e inhibir la innovación auténtica (Tourish, 2013).</p>
+      </div>
+    </div>
+    <div class="challenge-card">
+      <div class="ch-icon">🌎</div>
+      <div>
+        <h4>Factores contextuales</h4>
+        <p>La cultura nacional, la estructura y los recursos moderan la efectividad del modelo transformacional (Avolio & Yammarino, 2013).</p>
+      </div>
+    </div>
+    <div class="challenge-card">
+      <div class="ch-icon">🔄</div>
+      <div>
+        <h4>Liderazgo compartido</h4>
+        <p>En equipos auto-organizados, la innovación puede emerger de la distribución del liderazgo entre múltiples actores (Pearce & Conger, 2003).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div class="footer">
+    <p><strong>Sergio Andrés Capacho</strong> · UNAD – ECACEN · Liderazgo y Atributos Gerenciales · Abril 2026</p>
+    <div class="refs">
+      Referencias principales: Bass & Riggio (2006); Burns (1978); Drucker (2014); Northouse (2022); OCDE (2018); Senge (2006); Schwab (2016); Tidd & Bessant (2021); Yukl (2013).
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
